@@ -126,7 +126,7 @@
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-storybook": "^10.5.7",
 		"eslint-plugin-svelte": "^3.23.0",
-		"glob": "^13.0.6",
+		"glob": "^14.0.6",
 		"globals": "^17.11.0",
 		"jsdom": "^28.1.0",
 		"knip": "^6.41.0",
