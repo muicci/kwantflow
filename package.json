@@ -93,7 +93,7 @@
 		"mode-watcher": "^1.1.0",
 		"occt-import-js": "0.0.23",
 		"paneforge": "^1.0.2",
-		"papaparse": "^5.5.4",
+		"papaparse": "^5.7.1",
 		"pdf-lib": "^1.17.1",
 		"pdfjs-dist": "^6.2.108",
 		"svelte-sonner": "^1.1.1",
